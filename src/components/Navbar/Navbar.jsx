@@ -2,7 +2,7 @@ import React from "react";
 import { GiHamburgerMenu } from "react-icons/gi";
 import { motion } from "motion/react";
 
-const Navbar = ({SideBar ,setSideBar}) => {
+const Navbar = ({ SideBar, setSideBar }) => {
   return (
     <nav className="absolute top-0 left-0 w-full pt-10 text-white z-40">
       <div className="container">
@@ -35,7 +35,10 @@ const Navbar = ({SideBar ,setSideBar}) => {
               delay: 0.2,
             }}
           >
-            <GiHamburgerMenu className="text-3xl cursor-pointer" onClick={()=>setSideBar(!SideBar)}/>
+            <GiHamburgerMenu
+              className="text-3xl cursor-pointer"
+              onClick={() => setSideBar(!SideBar)}
+            />
           </motion.div>
         </div>
       </div>
