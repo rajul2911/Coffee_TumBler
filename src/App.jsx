@@ -1,8 +1,15 @@
 import React from 'react'
+import Hero from './components/Hero/Hero'
 
 const App = () => {
   return (
-    <div className='text-[25px] flex justify-center items-center'>App</div>
+    <div className='overflow-x-hidden'>
+
+      <Hero/>
+
+
+
+    </div>
   )
 }
 
